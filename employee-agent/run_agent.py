@@ -9,14 +9,18 @@ from config import (
 from collectors.system import device_id, device_info
 from collectors.activity import get_idle_seconds, get_active_window_info
 from collectors.screenshot import capture_jpeg
-from transport.api import safe_send_event, upload_shot, flush_spool
+from transport.api import safe_send_event, flush_spool_events, safe_send_shot,flush_spool_shots
 
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 def log(msg: str):
     ts = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     LOG_FILE.parent.mkdir(parents=True, exist_ok=True)
-    LOG_FILE.write_text((LOG_FILE.read_text(encoding="utf-8") if LOG_FILE.exists() else "") + f"[{ts}] {msg}\n", encoding="utf-8")
+    LOG_FILE.write_text(
+        (LOG_FILE.read_text(encoding="utf-8") if LOG_FILE.exists() else "") +
+        f"[{ts}] {msg}\n",
+        encoding="utf-8"
+    )
 
 def event_base():
     return {
@@ -30,7 +34,8 @@ def heartbeat_loop():
         try:
             payload = {**event_base(), "type": "heartbeat"}
             safe_send_event(payload)
-            flush_spool()
+            flush_spool_events()  
+            flush_spool_shots()
         except Exception as e:
             log("heartbeat error: " + str(e))
         time.sleep(HEARTBEAT_INTERVAL)
@@ -55,9 +60,11 @@ def poll_loop():
             if now - last_shot >= SCREENSHOT_INTERVAL:
                 path = capture_jpeg(SHOT_DIR)
                 meta = {**event_base(), "type": "screenshot", "path": str(path.name)}
-                if not upload_shot(path, meta):
-                    # keep file; server can be retried later or you can spool the path
-                    log(f"upload failed for {path.name}")
+                
+                safe_send_shot(path,meta)
+                # if not upload_shot(path, meta):
+                #     log(f"upload failed for {path.name}, spooling...")
+                #     add_shot_spool(meta, path)
                 last_shot = now
 
         except Exception:

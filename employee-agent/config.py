@@ -8,7 +8,7 @@ SHOT_URL    = f"{SERVER_BASE}/screenshot"
 
 # --- Intervals (seconds) ---
 POLL_SECONDS           = 60        # send active window + idle status
-SCREENSHOT_INTERVAL    = 3600      # 1 hour
+SCREENSHOT_INTERVAL    = 60      # 1 hour
 HEARTBEAT_INTERVAL     = 300       # 5 min
 
 # --- Local paths ---
