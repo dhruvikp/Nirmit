@@ -1,0 +1,23 @@
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+
+
+python -m venv .venv
+source .venv/Scripts/activate
+python -m pip install --upgrade pip
+
+pip install -r requirements.txt
+
+
+pip install pyinstaller
+pyinstaller --onefile --noconsole run_agent.py
+
+.\installer\install_task.ps1
+
+pyinstaller --noconfirm --onefile --windowed run_agent.py (create exe file)
+
+
+Employee:
+1. Install exe file
+2. Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+.\install_task.ps1
+

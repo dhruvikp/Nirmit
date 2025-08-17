@@ -1,0 +1,6 @@
+psutil
+pywin32
+mss
+requests
+Pillow
+pyinstaller

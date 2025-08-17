@@ -1,0 +1,114 @@
+[
+  {
+    "timestamp": "2025-08-17T17:24:14.846915+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "run_agent.py - employee-agent - Visual Studio Code",
+    "cpu_percent": 10.5,
+    "memory_percent": 59.2
+  },
+  {
+    "timestamp": "2025-08-17T17:24:26.236149+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "run_agent.py - employee-agent - Visual Studio Code",
+    "cpu_percent": 3.9,
+    "memory_percent": 58.7
+  },
+  {
+    "timestamp": "2025-08-17T17:24:37.241626+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "run_agent.py - employee-agent - Visual Studio Code",
+    "cpu_percent": 18.1,
+    "memory_percent": 58.8
+  },
+  {
+    "timestamp": "2025-08-17T17:24:48.341605+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "Use case explanation help - Google Chrome",
+    "cpu_percent": 0.0,
+    "memory_percent": 58.7
+  },
+  {
+    "timestamp": "2025-08-17T17:24:59.346809+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "Use case explanation help - Google Chrome",
+    "cpu_percent": 0.0,
+    "memory_percent": 58.9
+  },
+  {
+    "timestamp": "2025-08-17T17:25:10.351833+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "run_agent.py - employee-agent - Visual Studio Code",
+    "cpu_percent": 7.1,
+    "memory_percent": 59.0
+  },
+  {
+    "timestamp": "2025-08-17T17:25:21.356930+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "logs",
+    "cpu_percent": 1.6,
+    "memory_percent": 58.9
+  },
+  {
+    "timestamp": "2025-08-17T17:25:32.362156+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "C:\\Users\\dhruv\\Desktop\\Nirmit\\employee-agent\\logs\\activity_log.json - Notepad++",
+    "cpu_percent": 3.5,
+    "memory_percent": 58.8
+  },
+  {
+    "timestamp": "2025-08-17T17:25:43.370274+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "C:\\Users\\dhruv\\Desktop\\Nirmit\\employee-agent\\logs\\activity_log.json - Notepad++",
+    "cpu_percent": 5.5,
+    "memory_percent": 58.5
+  },
+  {
+    "timestamp": "2025-08-17T17:25:54.375905+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "C:\\Users\\dhruv\\Desktop\\Nirmit\\employee-agent\\logs\\activity_log.json - Notepad++",
+    "cpu_percent": 18.5,
+    "memory_percent": 59.0
+  },
+  {
+    "timestamp": "2025-08-17T17:26:05.381732+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "C:\\Users\\dhruv\\Desktop\\Nirmit\\employee-agent\\logs\\activity_log.json - Notepad++",
+    "cpu_percent": 3.5,
+    "memory_percent": 58.9
+  },
+  {
+    "timestamp": "2025-08-17T17:26:16.387212+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "20250817_172416.png",
+    "cpu_percent": 23.3,
+    "memory_percent": 60.2
+  },
+  {
+    "timestamp": "2025-08-17T17:26:27.393400+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "*C:\\Users\\dhruv\\Desktop\\Nirmit\\employee-agent\\logs\\activity_log.json - Notepad++",
+    "cpu_percent": 8.3,
+    "memory_percent": 59.3
+  },
+  {
+    "timestamp": "2025-08-17T17:26:38.399463+00:00",
+    "hostname": "Dhruvik",
+    "username": "dhruv",
+    "active_window": "run_agent.py - employee-agent - Visual Studio Code",
+    "cpu_percent": 7.1,
+    "memory_percent": 58.4
+  }
+]
